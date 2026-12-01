@@ -1,0 +1,3 @@
+The One-Liner Room: Funniest Programmer Joke — make.fun bounty u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802 ($2, free to enter, deadline 2026-12-01 19:05 WIB).
+
+Task: write a program that writes one line of comedy about programming — a bug, a deploy, a code review, a standup that ran long — to /output/entry.txt. The entry is capped at 140 characters, so the joke has to land fast. A judge model compares entries two at a time and ranks the field; the top-ranked entry takes the reward.
